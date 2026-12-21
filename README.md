@@ -1,61 +1,150 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="Julio Augusto Braganza — Junior Frontend Developer, Nero Project" width="100%" />
 
-  ![Open to work](https://img.shields.io/badge/Open%20to%20work-Remote-536b45?style=for-the-badge)
+<p align="center">
+  <img src="./assets/banner.png" width="100%" alt="NERO Executive Platinum 2027"/>
+</p>
 
-  [Portfolio](https://nero-project-jet.vercel.app) · [LinkedIn](https://www.linkedin.com/in/augusto-braganza-825370383) · [Email](mailto:augustobraganza768@gmail.com)
-</div>
+<h1 align="center">Julio Augusto Braganza</h1>
 
-## About me
+<h3 align="center">
+Full Stack Developer | Software Engineering
+</h3>
 
-I'm a junior frontend developer based in Buenos Aires, Argentina. I build responsive websites and interactive interfaces through personal projects, and I'm looking for my first professional opportunity in a remote development team.
+<p align="center">
+Buenos Aires, Argentina · Open to Work — Remote
+</p>
 
-My core stack is HTML, CSS, JavaScript and React. I also practice TypeScript, Git, Vite and web deployment, and use AI-assisted development tools while continuing to strengthen my programming fundamentals.
+<p align="center">
+  <a href="https://julio-augusto-braganza-portfolio.pages.dev/">Portfolio</a> •
+  <a href="https://nero-project-studio.pages.dev/">NERO Project</a> •
+  <a href="https://www.linkedin.com/in/augusto-braganza-825370383/">LinkedIn</a>
+</p>
 
-## Tech stack
+---
 
-![HTML5](https://img.shields.io/badge/HTML5-222222?style=flat-square&logo=html5) ![CSS3](https://img.shields.io/badge/CSS3-222222?style=flat-square&logo=css) ![JavaScript](https://img.shields.io/badge/JavaScript-222222?style=flat-square&logo=javascript) ![React](https://img.shields.io/badge/React-222222?style=flat-square&logo=react) ![TypeScript](https://img.shields.io/badge/TypeScript-222222?style=flat-square&logo=typescript) ![Git](https://img.shields.io/badge/Git-222222?style=flat-square&logo=git) ![GitHub](https://img.shields.io/badge/GitHub-222222?style=flat-square&logo=github) ![Vite](https://img.shields.io/badge/Vite-222222?style=flat-square&logo=vite) ![Vercel](https://img.shields.io/badge/Vercel-222222?style=flat-square&logo=vercel)
+## About Me
 
-## Featured portfolio — Nero Project
+I am a junior Full Stack Developer focused on Software Engineering, building secure, maintainable and reliable digital solutions.
 
-[Nero Project](https://nero-project-jet.vercel.app) is my personal portfolio, bringing together web interfaces, interactive experiences, project case studies and professional credentials.
+My independent projects combine frontend and backend development, software architecture, relational databases, automated testing, deployment and AI-assisted development with technical review.
 
-| Selected projects | Focus |
-| --- | --- |
-| Little Saints | React, TypeScript and interactive interfaces |
-| Unicode Studios | Digital gallery, filtering and shopping cart |
-| Rossi Franco | Responsive product catalog and WhatsApp inquiries |
-| PuppiLOVE | Interactive pet simulation and game logic |
-| Kitty Vibes | Themed interfaces and interactive experiences |
+Currently open to remote job opportunities, freelance projects and professional collaborations.
 
-[Explore the portfolio](https://nero-project-jet.vercel.app) · [Browse my repositories](https://github.com/augustobraganza768-droid?tab=repositories)
+## Technical Stack
 
-## Education & certifications
+### Frontend
 
-Secondary education — Escuela Normal Superior Mariano Moreno (2021).
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite)
 
-| Course | Provider | Credential |
-| --- | --- | --- |
-| Responsive Web Design | freeCodeCamp | [View certificate](assets/certificates/responsive.webp) |
-| JavaScript | freeCodeCamp | [View certificate](assets/certificates/javascript.webp) |
-| Front End Development Libraries | freeCodeCamp | [View certificate](assets/certificates/frontend.webp) |
-| Basic Programming | Platzi | [View certificate](assets/certificates/platzi-programacion.webp) |
-| Introduction to AI-assisted development | MoureDev / BIG school | [View certificate](assets/certificates/agentes-ia.webp) |
-| HTML & CSS | Microsoft Learn | Credential link pending |
-| English A2 | freeCodeCamp | Credential link pending |
+### Backend
 
-Spanish: native · English: intermediate (self-assessed).
+![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,python,fastapi)
 
-## GitHub activity
+### Databases & Infrastructure
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=augustobraganza768-droid&show_icons=true&hide_border=true&theme=dark)
+![Infrastructure](https://skillicons.dev/icons?i=postgres,sqlite,redis,prisma,docker,cloudflare,vercel)
 
-![Contribution animation](https://raw.githubusercontent.com/augustobraganza768-droid/augustobraganza768-droid/output/github-contribution-grid-snake.svg)
+### Development Tools
 
-[View my GitHub activity](https://github.com/augustobraganza768-droid)
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,bash)
 
-## Let's connect
+## Featured Projects
 
-I'm open to remote junior and trainee frontend opportunities.
+### NERO Business
 
-[Portfolio](https://nero-project-jet.vercel.app) · [LinkedIn](https://www.linkedin.com/in/augusto-braganza-825370383) · [Email](mailto:augustobraganza768@gmail.com)
+Business management and analytics platform.
+
+- Business reporting and financial management
+- Authentication and database integration
+- Automated testing
+- React, Express, Prisma and PostgreSQL
+
+[Live Application](https://nero-business.onrender.com/) |
+[Source Code](https://github.com/augustobraganza768-droid/Nero-Business)
+
+### NERO Commerce
+
+Full stack e-commerce platform.
+
+- Product catalog and shopping cart
+- Simulated payment processing
+- Digital library and administration
+- Next.js, NestJS, PostgreSQL and Redis
+
+[Live Demo](https://nero-commerce.vercel.app/) |
+[Source Code](https://github.com/augustobraganza768-droid/Nero-Commerce)
+
+### NERO Sentinel
+
+Software service monitoring platform.
+
+- Service monitoring
+- Incident management and alerts
+- Public demonstration with simulated monitoring
+- Python, FastAPI, React and TypeScript
+
+[Live Demo](https://nero-sentinel.onrender.com/) |
+[Source Code](https://github.com/augustobraganza768-droid/Nero-Sentinel)
+
+### NERO Project — Digital Studio
+
+Independent digital development initiative focused on web applications, digital experiences and software solutions.
+
+[Official Website](https://nero-project-studio.pages.dev/) |
+[Source Code](https://github.com/augustobraganza768-droid/Nero-Website)
+
+### Professional Portfolio
+
+Bilingual professional portfolio, resume center and protected contact API.
+
+[Visit Portfolio](https://julio-augusto-braganza-portfolio.pages.dev/)
+
+## Engineering Principles
+
+- Clean and maintainable code
+- Software architecture
+- Security by design
+- Automated testing
+- Performance and accessibility
+- Technical documentation
+- Continuous learning
+- AI-assisted development with human review
+
+## Certifications & Completed Training
+
+| Institution | Certification or Training |
+|---|---|
+| freeCodeCamp | Responsive Web Design |
+| freeCodeCamp | JavaScript |
+| freeCodeCamp | Front End Development Libraries |
+| freeCodeCamp | Python |
+| freeCodeCamp | Relational Databases |
+| freeCodeCamp | Back End Development and APIs |
+| freeCodeCamp | A2 English for Developers |
+| Microsoft Learn | HTML and CSS |
+| Platzi | Basic Programming |
+| BIG school / MoureDev | AI-assisted Development |
+
+## GitHub Activity
+
+[Explore my repositories](https://github.com/augustobraganza768-droid?tab=repositories)
+
+## Languages
+
+- Spanish — Native
+- English — A2
+
+## Contact
+
+- Portfolio: https://julio-augusto-braganza-portfolio.pages.dev/
+- LinkedIn: https://www.linkedin.com/in/augusto-braganza-825370383/
+- Email: augustobraganza768@gmail.com
+
+---
+
+<p align="center">
+  <strong>NERO PROJECT</strong>
+</p>
+
+<p align="center">
+  DESIGN · CODE · ENGINEERING
+</p>
